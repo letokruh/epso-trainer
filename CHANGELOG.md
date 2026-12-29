@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Field questions get a new option order each session. The bank stores the right answer at A in
+  203 of 217, and the app showed that order. Explanations refer to options as `{B}`, which the
+  app prints as the letter on screen; a test rejects unmarked letters.
+
 ## 0.2.0 — 2026-07-18
 
 M3 (first generation run):
