@@ -4,12 +4,12 @@
 // follow the default curriculum (easy → hard). Procedural reasoning items fill
 // spare slots — the infinite, LLM-free part of the bank.
 
-import type { Item, ItemType } from '@/content/types'
+import type { Item, ItemType, OptionKey } from '@/content/types'
 import { isDue, retrievability, type SchedulerState } from './fsrs'
 import { goldilocksScore } from './elo'
 import { generateNumericalItem } from './procedural/numerical'
 import { generateAbstractItem } from './procedural/abstract'
-import { mulberry32, randInt } from './rng'
+import { mulberry32, randInt, shuffle, type Rng } from './rng'
 
 export const WARMUP_ANSWERS = 100
 
@@ -64,6 +64,22 @@ function fillProcedural(slots: number, cfg: SessionConfig): Item[] {
 }
 
 /**
+ * Field items get a new option order each session; the bank stores nearly every
+ * key at A. `{B}` in a rationale is a reference to option B and follows its text.
+ */
+function mixOptions(item: Item, rng: Rng): Item {
+  if (item.type !== 'field_mcq') return item
+  const from = shuffle(rng, item.options)
+  const letter = new Map(from.map((o, i) => [o.key, item.options[i].key]))
+  return {
+    ...item,
+    options: from.map((o, i) => ({ key: item.options[i].key, text: o.text })),
+    correct: letter.get(item.correct)!,
+    rationale: item.rationale.replace(/\{([A-D])\}/g, (_, k: OptionKey) => letter.get(k) ?? k),
+  }
+}
+
+/**
  * Build a session from the static bank + per-item progress.
  * Order: due (weakest first) → new (curriculum or Goldilocks) → procedural fill.
  */
@@ -73,6 +89,8 @@ export function buildSession(
   cfg: SessionConfig,
 ): Item[] {
   const flags = cfg.reviewFlags
+  const mixRng = mulberry32((cfg.seed ?? 1) ^ 0x5bd1e995)
+  const mix = (items: Item[]) => items.map((i) => mixOptions(i, mixRng))
   const pool = bank.filter(
     (i) => i.type !== 'eufte_scenario' && matches(i, cfg) && flags?.get(i.id) !== 'rejected',
   )
@@ -87,7 +105,7 @@ export function buildSession(
       ;[drawn[i], drawn[j]] = [drawn[j], drawn[i]]
     }
     const picked = drawn.slice(0, cfg.size)
-    return [...picked, ...fillProcedural(cfg.size - picked.length, cfg)]
+    return [...mix(picked), ...fillProcedural(cfg.size - picked.length, cfg)]
   }
 
   const due = pool
@@ -113,5 +131,5 @@ export function buildSession(
   const chosen = ranked.slice(0, Math.max(0, newSlots))
 
   const procedural = fillProcedural(cfg.size - due.length - chosen.length, cfg)
-  return [...due, ...chosen, ...procedural]
+  return [...mix([...due, ...chosen]), ...procedural]
 }

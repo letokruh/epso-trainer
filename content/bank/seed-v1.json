@@ -16,7 +16,7 @@
         { "key": "D", "text": "A voluntary code of conduct with no binding obligations" }
       ],
       "correct": "B",
-      "rationale": "The AI Act is built on a risk-based pyramid: prohibited practices (unacceptable risk), high-risk systems with strict obligations, limited-risk systems with transparency duties, and minimal-risk systems left largely unregulated. A is wrong because the Act is horizontal, not sectoral; C describes no EU instrument; D ignores that the Act is a binding regulation with penalties.",
+      "rationale": "The AI Act is built on a risk-based pyramid: prohibited practices (unacceptable risk), high-risk systems with strict obligations, limited-risk systems with transparency duties, and minimal-risk systems left largely unregulated. {A} is wrong because the Act is horizontal, not sectoral; {C} describes no EU instrument; {D} ignores that the Act is a binding regulation with penalties.",
       "source": { "title": "Reg. (EU) 2024/1689, Recitals 26; Art. 5, 6, 50", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" },
       "provenance": { "generator": "hand", "run": "2026-07-18", "reviewed": true },
       "version": 1
@@ -35,7 +35,7 @@
         { "key": "D", "text": "Permitted whenever the system is registered in the EU database" }
       ],
       "correct": "C",
-      "rationale": "Art. 5(1)(h) prohibits real-time remote biometric identification in publicly accessible spaces for law enforcement, but Art. 5(2)–(7) carves out narrow exceptions (search for specific victims, prevention of imminent threats, locating suspects of serious crimes) requiring prior judicial or administrative authorisation. A and B miss the exception structure — a classic EPSO trap pair; D confuses the high-risk registration duty with the Art. 5 regime.",
+      "rationale": "Art. 5(1)(h) prohibits real-time remote biometric identification in publicly accessible spaces for law enforcement, but Art. 5(2)–(7) carves out narrow exceptions (search for specific victims, prevention of imminent threats, locating suspects of serious crimes) requiring prior judicial or administrative authorisation. {A} and {B} miss the exception structure — a classic EPSO trap pair; {D} confuses the high-risk registration duty with the Art. 5 regime.",
       "source": { "title": "Reg. (EU) 2024/1689, Art. 5(1)(h), 5(2)-(7)", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" },
       "provenance": { "generator": "hand", "run": "2026-07-18", "reviewed": true },
       "version": 1
@@ -54,7 +54,7 @@
         { "key": "D", "text": "General-purpose AI models trained on more than 10^25 FLOPs" }
       ],
       "correct": "A",
-      "rationale": "Emotion inference in workplace and education settings is prohibited by Art. 5(1)(f), with a medical/safety carve-out. B is a transparency obligation (Art. 50), not a prohibition. C is a high-risk use case (Annex III), regulated but permitted. D triggers the systemic-risk GPAI regime (Art. 51), not a ban.",
+      "rationale": "Emotion inference in workplace and education settings is prohibited by Art. 5(1)(f), with a medical/safety carve-out. {B} is a transparency obligation (Art. 50), not a prohibition. {C} is a high-risk use case (Annex III), regulated but permitted. {D} triggers the systemic-risk GPAI regime (Art. 51), not a ban.",
       "source": { "title": "Reg. (EU) 2024/1689, Art. 5(1)(f); Annex III; Art. 50-51", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" },
       "provenance": { "generator": "hand", "run": "2026-07-18", "reviewed": true },
       "version": 1
@@ -73,7 +73,7 @@
         { "key": "D", "text": "A mandatory external audit by a notified body in all cases" }
       ],
       "correct": "B",
-      "rationale": "Articles 9–15 set the substantive requirements (risk management system, data and data governance, technical documentation, record-keeping, transparency, human oversight, accuracy/robustness/cybersecurity) and Art. 43 requires conformity assessment before placing on the market. A inverts the logic; C invents a fee; D overstates — for most Annex III systems, internal-control conformity assessment suffices, notified-body involvement is the exception (e.g. remote biometrics).",
+      "rationale": "Articles 9–15 set the substantive requirements (risk management system, data and data governance, technical documentation, record-keeping, transparency, human oversight, accuracy/robustness/cybersecurity) and Art. 43 requires conformity assessment before placing on the market. {A} inverts the logic; {C} invents a fee; {D} overstates — for most Annex III systems, internal-control conformity assessment suffices, notified-body involvement is the exception (e.g. remote biometrics).",
       "source": { "title": "Reg. (EU) 2024/1689, Art. 9-15, 43", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" },
       "provenance": { "generator": "hand", "run": "2026-07-18", "reviewed": true },
       "version": 1
@@ -92,7 +92,7 @@
         { "key": "D", "text": "Must obtain a derogation decision from the European Commission before deployment" }
       ],
       "correct": "A",
-      "rationale": "Art. 6(3) lets providers rebut the high-risk presumption for Annex III systems that do not pose a significant risk (e.g. narrow procedural tasks), but the assessment must be documented and the system registered (Art. 6(4), Art. 49(2)). B states the pre-derogation position; C confuses out-of-scope with derogation; D — no Commission pre-approval exists, though the Commission may review classifications.",
+      "rationale": "Art. 6(3) lets providers rebut the high-risk presumption for Annex III systems that do not pose a significant risk (e.g. narrow procedural tasks), but the assessment must be documented and the system registered (Art. 6(4), Art. 49(2)). {B} states the pre-derogation position; {C} confuses out-of-scope with derogation; {D} — no Commission pre-approval exists, though the Commission may review classifications.",
       "source": { "title": "Reg. (EU) 2024/1689, Art. 6(3)-(4), 49(2)", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" },
       "provenance": { "generator": "hand", "run": "2026-07-18", "reviewed": true },
       "version": 1
@@ -111,7 +111,7 @@
         { "key": "D", "text": "It processes special categories of personal data" }
       ],
       "correct": "B",
-      "rationale": "Art. 51(2) sets a presumption of high-impact capabilities when training compute exceeds 10^25 FLOPs; the Commission may also designate models by decision. A borrows the DSA's very-large-platform threshold — a deliberate cross-regulation trap; C is the opposite (open-source models get partial exemptions from GPAI obligations, not systemic-risk status); D is a GDPR concept.",
+      "rationale": "Art. 51(2) sets a presumption of high-impact capabilities when training compute exceeds 10^25 FLOPs; the Commission may also designate models by decision. {A} borrows the DSA's very-large-platform threshold — a deliberate cross-regulation trap; {C} is the opposite (open-source models get partial exemptions from GPAI obligations, not systemic-risk status); {D} is a GDPR concept.",
       "source": { "title": "Reg. (EU) 2024/1689, Art. 51", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" },
       "provenance": { "generator": "hand", "run": "2026-07-18", "reviewed": true },
       "version": 1
@@ -130,7 +130,7 @@
         { "key": "D", "text": "Appointing an authorised representative established in the Union" }
       ],
       "correct": "C",
-      "rationale": "Art. 53(1)(c)-(d) — the copyright-compliance policy and the public training-content summary — apply to all GPAI providers; the open-source exemption in Art. 53(2) covers the documentation duties in 53(1)(a)-(b), not these. A and B apply only to systemic-risk models (Art. 52, 55). D applies to third-country providers, and open-source models are exempt (Art. 54(6)).",
+      "rationale": "Art. 53(1)(c)-(d) — the copyright-compliance policy and the public training-content summary — apply to all GPAI providers; the open-source exemption in Art. 53(2) covers the documentation duties in 53(1)(a)-(b), not these. {A} and {B} apply only to systemic-risk models (Art. 52, 55). {D} applies to third-country providers, and open-source models are exempt (Art. 54(6)).",
       "source": { "title": "Reg. (EU) 2024/1689, Art. 53-55", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" },
       "provenance": { "generator": "hand", "run": "2026-07-18", "reviewed": true },
       "version": 1
@@ -168,7 +168,7 @@
         { "key": "D", "text": "Nothing — GDPR does not address automated decision-making" }
       ],
       "correct": "A",
-      "rationale": "Art. 22(1) GDPR establishes the right not to be subject to solely automated decisions with legal or similarly significant effects; Art. 22(2) lists the three exceptions and Art. 22(3) requires safeguards including human intervention. B overstates — transparency rights (Art. 13-15) cover 'meaningful information about the logic involved', not source code; C invents a remedy; D is flatly wrong.",
+      "rationale": "Art. 22(1) GDPR establishes the right not to be subject to solely automated decisions with legal or similarly significant effects; Art. 22(2) lists the three exceptions and Art. 22(3) requires safeguards including human intervention. {B} overstates — transparency rights (Art. 13-15) cover 'meaningful information about the logic involved', not source code; {C} invents a remedy; {D} is flatly wrong.",
       "source": { "title": "Reg. (EU) 2016/679 (GDPR), Art. 22", "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj" },
       "provenance": { "generator": "hand", "run": "2026-07-18", "reviewed": true },
       "version": 1
@@ -187,7 +187,7 @@
         { "key": "D", "text": "Whether pseudonymised data falls outside GDPR entirely" }
       ],
       "correct": "A",
-      "rationale": "The central issue (see EDPB Opinion 28/2024 on AI models) is the Art. 6 legal basis, usually Art. 6(1)(f) legitimate interests, assessed via the three-step test. B is a category error — the model is not a legal actor; the developer is the controller. C is a persistent myth: public availability does not remove GDPR protection. D — pseudonymised data is still personal data (Recital 26); only anonymous data escapes.",
+      "rationale": "The central issue (see EDPB Opinion 28/2024 on AI models) is the Art. 6 legal basis, usually Art. 6(1)(f) legitimate interests, assessed via the three-step test. {B} is a category error — the model is not a legal actor; the developer is the controller. {C} is a persistent myth: public availability does not remove GDPR protection. {D} — pseudonymised data is still personal data (Recital 26); only anonymous data escapes.",
       "source": { "title": "GDPR Art. 6; EDPB Opinion 28/2024", "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/opinion-board-art-64/opinion-282024-certain-data-protection-aspects_en" },
       "provenance": { "generator": "hand", "run": "2026-07-18", "reviewed": true },
       "version": 1
@@ -206,7 +206,7 @@
         { "key": "D", "text": "The legal framework for data intermediation services and data altruism" }
       ],
       "correct": "A",
-      "rationale": "The Data Act gives users of connected (IoT) products rights to access and share the data they generate, regulates B2B/B2G data sharing terms, and adds cloud provider switching obligations. B overstates its international-transfer safeguards (Art. 32 protects against unlawful third-country access, not all transfers); C is not in any EU act; D describes the Data Governance Act — the classic DA/DGA confusion pair.",
+      "rationale": "The Data Act gives users of connected (IoT) products rights to access and share the data they generate, regulates B2B/B2G data sharing terms, and adds cloud provider switching obligations. {B} overstates its international-transfer safeguards (Art. 32 protects against unlawful third-country access, not all transfers); {C} is not in any EU act; {D} describes the Data Governance Act — the classic DA/DGA confusion pair.",
       "source": { "title": "Reg. (EU) 2023/2854 (Data Act), Art. 3-5, 23-31", "url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj" },
       "provenance": { "generator": "hand", "run": "2026-07-18", "reviewed": true },
       "version": 1
@@ -225,7 +225,7 @@
         { "key": "D", "text": "High-value dataset lists that public bodies must publish free of charge" }
       ],
       "correct": "A",
-      "rationale": "Chapter IV DGA creates 'data altruism organisations recognised in the Union' — registered entities collecting data that individuals and companies volunteer for general-interest purposes. B and C exist nowhere. D is real EU law but belongs to the Open Data Directive's implementing regulation on high-value datasets, not the DGA — a cross-instrument trap.",
+      "rationale": "Chapter IV DGA creates 'data altruism organisations recognised in the Union' — registered entities collecting data that individuals and companies volunteer for general-interest purposes. {B} and {C} exist nowhere. {D} is real EU law but belongs to the Open Data Directive's implementing regulation on high-value datasets, not the DGA — a cross-instrument trap.",
       "source": { "title": "Reg. (EU) 2022/868 (DGA), Chapter IV", "url": "https://eur-lex.europa.eu/eli/reg/2022/868/oj" },
       "provenance": { "generator": "hand", "run": "2026-07-18", "reviewed": true },
       "version": 1
@@ -244,7 +244,7 @@
         { "key": "D", "text": "After anonymisation certified by the European Data Protection Supervisor" }
       ],
       "correct": "A",
-      "rationale": "Art. 14 ODD and Implementing Regulation 2023/138 require high-value datasets (geospatial, earth observation, meteorological, statistics, companies, mobility) to be free, machine-readable, and accessible via APIs and, where relevant, bulk download. B describes the default charging regime for other documents; C — no exclusivity of channel exists; D invents an EDPS certification role.",
+      "rationale": "Art. 14 ODD and Implementing Regulation 2023/138 require high-value datasets (geospatial, earth observation, meteorological, statistics, companies, mobility) to be free, machine-readable, and accessible via APIs and, where relevant, bulk download. {B} describes the default charging regime for other documents; {C} — no exclusivity of channel exists; {D} invents an EDPS certification role.",
       "source": { "title": "Dir. (EU) 2019/1024, Art. 13-14; Impl. Reg. (EU) 2023/138", "url": "https://eur-lex.europa.eu/eli/dir/2019/1024/oj" },
       "provenance": { "generator": "hand", "run": "2026-07-18", "reviewed": true },
       "version": 1
@@ -263,7 +263,7 @@
         { "key": "D", "text": "Covariate shift — the input distribution changed between training and deployment" }
       ],
       "correct": "B",
-      "rationale": "Large train/test performance gap with strong training performance is the textbook signature of overfitting. A would show poor performance on both sets. C would inflate test performance, not depress it. D refers to distribution change over time or across environments, not the train/held-out gap on data drawn from the same distribution.",
+      "rationale": "Large train/test performance gap with strong training performance is the textbook signature of overfitting. {A} would show poor performance on both sets. {C} would inflate test performance, not depress it. {D} refers to distribution change over time or across environments, not the train/held-out gap on data drawn from the same distribution.",
       "source": { "title": "Goodfellow, Bengio, Courville — Deep Learning, ch. 5 (generalization)", "url": "https://www.deeplearningbook.org/" },
       "provenance": { "generator": "hand", "run": "2026-07-18", "reviewed": true },
       "version": 1
@@ -301,7 +301,7 @@
         { "key": "D", "text": "Tokenizer inefficiency on non-English text" }
       ],
       "correct": "A",
-      "rationale": "RAG retrieves relevant documents at query time and conditions generation on them, grounding outputs in verifiable, current sources — addressing hallucination and the training-data cutoff. It typically adds latency (against B), does nothing for prompt injection (retrieved content can itself carry injections — against C), and is orthogonal to tokenization (D).",
+      "rationale": "RAG retrieves relevant documents at query time and conditions generation on them, grounding outputs in verifiable, current sources — addressing hallucination and the training-data cutoff. It typically adds latency (against {B}), does nothing for prompt injection (retrieved content can itself carry injections — against {C}), and is orthogonal to tokenization ({D}).",
       "source": { "title": "Lewis et al. (2020), Retrieval-Augmented Generation for Knowledge-Intensive NLP", "url": "https://arxiv.org/abs/2005.11401" },
       "provenance": { "generator": "hand", "run": "2026-07-18", "reviewed": true },
       "version": 1
@@ -320,7 +320,7 @@
         { "key": "D", "text": "Eliminates the need for any position information" }
       ],
       "correct": "B",
-      "rationale": "Scaled dot-product attention computes pairwise interactions between all token positions — O(n²) in sequence length — enabling parallel training, unlike sequential RNNs (A). C confuses attention with CNNs. D is backwards: because attention is permutation-invariant, transformers need explicit positional encodings.",
+      "rationale": "Scaled dot-product attention computes pairwise interactions between all token positions — O(n²) in sequence length — enabling parallel training, unlike sequential RNNs ({A}). {C} confuses attention with CNNs. {D} is backwards: because attention is permutation-invariant, transformers need explicit positional encodings.",
       "source": { "title": "Vaswani et al. (2017), Attention Is All You Need", "url": "https://arxiv.org/abs/1706.03762" },
       "provenance": { "generator": "hand", "run": "2026-07-18", "reviewed": true },
       "version": 1
@@ -339,7 +339,7 @@
         { "key": "D", "text": "Fraud detection requires unsupervised learning, so accuracy is undefined" }
       ],
       "correct": "A",
-      "rationale": "With 1% positives, the majority-class baseline achieves 99% accuracy — so 98% may be worse than doing nothing. Class-imbalance-aware metrics (precision, recall, F1, PR-AUC) are required. B is a non sequitur; C invents a standard; D is false — supervised fraud models are common and accuracy is computable, just misleading.",
+      "rationale": "With 1% positives, the majority-class baseline achieves 99% accuracy — so 98% may be worse than doing nothing. Class-imbalance-aware metrics (precision, recall, F1, PR-AUC) are required. {B} is a non sequitur; {C} invents a standard; {D} is false — supervised fraud models are common and accuracy is computable, just misleading.",
       "source": { "title": "He & Garcia (2009), Learning from Imbalanced Data, IEEE TKDE", "url": "https://doi.org/10.1109/TKDE.2008.239" },
       "provenance": { "generator": "hand", "run": "2026-07-18", "reviewed": true },
       "version": 1
@@ -358,7 +358,7 @@
         { "key": "D", "text": "Normalising features using statistics computed on the training window only" }
       ],
       "correct": "B",
-      "rationale": "Random K-fold on time series causes temporal leakage: the model effectively sees the future, producing optimistic scores that collapse in production. A and C are correct practice; D is exactly how normalisation should be done (fitting the scaler on all data would itself be leakage).",
+      "rationale": "Random K-fold on time series causes temporal leakage: the model effectively sees the future, producing optimistic scores that collapse in production. {A} and {C} are correct practice; {D} is exactly how normalisation should be done (fitting the scaler on all data would itself be leakage).",
       "source": { "title": "Bergmeir & Benítez (2012), On the use of cross-validation for time series predictor evaluation", "url": "https://doi.org/10.1016/j.ins.2011.12.028" },
       "provenance": { "generator": "hand", "run": "2026-07-18", "reviewed": true },
       "version": 1
@@ -396,7 +396,7 @@
         { "key": "D", "text": "Data poisoning of the training set" }
       ],
       "correct": "B",
-      "rationale": "Indirect prompt injection delivers the adversarial instruction through content the model consumes at inference time (retrieved documents, web pages, emails) rather than the user's own prompt (direct injection, A). Model inversion (C) reconstructs training data from model outputs; data poisoning (D) corrupts the training corpus, not inference-time inputs.",
+      "rationale": "Indirect prompt injection delivers the adversarial instruction through content the model consumes at inference time (retrieved documents, web pages, emails) rather than the user's own prompt (direct injection, {A}). Model inversion ({C}) reconstructs training data from model outputs; data poisoning ({D}) corrupts the training corpus, not inference-time inputs.",
       "source": { "title": "OWASP Top 10 for LLM Applications — LLM01 Prompt Injection", "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/" },
       "provenance": { "generator": "hand", "run": "2026-07-18", "reviewed": true },
       "version": 1
@@ -415,7 +415,7 @@
         { "key": "D", "text": "Floating-point accumulation errors — switch to 64-bit precision" }
       ],
       "correct": "A",
-      "rationale": "Gradual degradation with unchanged code is the classic drift signature: the world moves away from the training distribution. The standard MLOps response is distribution monitoring plus scheduled or triggered retraining. B/D would produce crashes or numerical issues, not slow accuracy decay; C is possible but not the most likely explanation for gradual, months-long decline.",
+      "rationale": "Gradual degradation with unchanged code is the classic drift signature: the world moves away from the training distribution. The standard MLOps response is distribution monitoring plus scheduled or triggered retraining. {B}/{D} would produce crashes or numerical issues, not slow accuracy decay; {C} is possible but not the most likely explanation for gradual, months-long decline.",
       "source": { "title": "Sculley et al. (2015), Hidden Technical Debt in Machine Learning Systems", "url": "https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems" },
       "provenance": { "generator": "hand", "run": "2026-07-18", "reviewed": true },
       "version": 1
@@ -434,7 +434,7 @@
         { "key": "D", "text": "None — public bodies are exempt from the AI Act" }
       ],
       "correct": "A",
-      "rationale": "Art. 27 requires deployers that are public bodies (and certain private providers of public services) to conduct a fundamental rights impact assessment (FRIA) before putting a high-risk system into use, and to notify the market surveillance authority. B is not required by the Act; C is institutional nonsense; D inverts the rule — the public sector is a primary target of the high-risk regime.",
+      "rationale": "Art. 27 requires deployers that are public bodies (and certain private providers of public services) to conduct a fundamental rights impact assessment (FRIA) before putting a high-risk system into use, and to notify the market surveillance authority. {B} is not required by the Act; {C} is institutional nonsense; {D} inverts the rule — the public sector is a primary target of the high-risk regime.",
       "source": { "title": "Reg. (EU) 2024/1689, Art. 27", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" },
       "provenance": { "generator": "hand", "run": "2026-07-18", "reviewed": true },
       "version": 1
@@ -472,7 +472,7 @@
         { "key": "D", "text": "Is merely a recommendation without binding force" }
       ],
       "correct": "A",
-      "rationale": "Under Art. 288 TFEU a regulation is binding in its entirety and directly applicable in every member state; a directive (B) needs transposition. C describes no EU instrument — adopted acts bind all member states regardless of vote; D describes recommendations and opinions, which are non-binding.",
+      "rationale": "Under Art. 288 TFEU a regulation is binding in its entirety and directly applicable in every member state; a directive ({B}) needs transposition. {C} describes no EU instrument — adopted acts bind all member states regardless of vote; {D} describes recommendations and opinions, which are non-binding.",
       "source": { "title": "TFEU, Art. 288", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12016E288" },
       "provenance": { "generator": "hand", "run": "2026-07-18", "reviewed": true },
       "version": 1
