@@ -29,10 +29,10 @@
       "difficulty_b": 0.4,
       "stem": "A member state's police force wants to deploy real-time remote biometric identification in public spaces. Under Article 5 of the AI Act, this is:",
       "options": [
-        { "key": "A", "text": "Always permitted, since law enforcement is exempt from the AI Act" },
-        { "key": "B", "text": "Always prohibited without exception" },
+        { "key": "A", "text": "Always permitted, since law enforcement is exempt from the AI Act and governed only by national law" },
+        { "key": "B", "text": "Always prohibited without exception, because Article 5 bans every law-enforcement use of it in public spaces" },
         { "key": "C", "text": "Prohibited in principle, with narrow exceptions (e.g. targeted search for victims, imminent terrorist threat) subject to prior authorisation" },
-        { "key": "D", "text": "Permitted whenever the system is registered in the EU database" }
+        { "key": "D", "text": "Permitted whenever the system is registered in the EU database for high-risk AI systems before it is put into use" }
       ],
       "correct": "C",
       "rationale": "Art. 5(1)(h) prohibits real-time remote biometric identification in publicly accessible spaces for law enforcement, but Art. 5(2)–(7) carves out narrow exceptions (search for specific victims, prevention of imminent threats, locating suspects of serious crimes) requiring prior judicial or administrative authorisation. {A} and {B} miss the exception structure — a classic EPSO trap pair; {D} confuses the high-risk registration duty with the Art. 5 regime.",
@@ -163,9 +163,9 @@
       "stem": "A DG deploys an ML model that produces legally significant decisions about individuals fully automatically. Under Article 22 GDPR, the data subject has the right to:",
       "options": [
         { "key": "A", "text": "Not be subject to such a decision, unless an exception applies (contract, Union/member-state law, or explicit consent) with suitable safeguards" },
-        { "key": "B", "text": "A full disclosure of the model's source code and training data" },
-        { "key": "C", "text": "Monetary compensation for every automated decision taken" },
-        { "key": "D", "text": "Nothing — GDPR does not address automated decision-making" }
+        { "key": "B", "text": "A full disclosure of the model's source code and training data, so that the decision can be audited independently" },
+        { "key": "C", "text": "Monetary compensation for every automated decision taken about them, whether or not it caused damage" },
+        { "key": "D", "text": "Nothing — GDPR does not address automated decision-making, which is left entirely to other legislation" }
       ],
       "correct": "A",
       "rationale": "Art. 22(1) GDPR establishes the right not to be subject to solely automated decisions with legal or similarly significant effects; Art. 22(2) lists the three exceptions and Art. 22(3) requires safeguards including human intervention. {B} overstates — transparency rights (Art. 13-15) cover 'meaningful information about the logic involved', not source code; {C} invents a remedy; {D} is flatly wrong.",

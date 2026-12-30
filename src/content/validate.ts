@@ -4,6 +4,9 @@
 
 import { ITEM_TYPES, OPTION_KEYS, type Item } from './types'
 
+/** A field answer longer than this many times its longest distractor is a length cue. */
+export const MAX_LENGTH_RATIO = 2
+
 export interface ValidationError {
   id: string
   problem: string
@@ -45,6 +48,13 @@ export function validateItem(raw: unknown): ValidationError[] {
     // Exactly-one-correct: the correct key must exist among the options, once.
     if (keys.filter((k) => k === raw.correct).length !== 1)
       push(`correct key ${String(raw.correct)} does not match exactly one option`)
+    // Length cue (issue #8): a right answer far longer than every distractor gives itself away.
+    if (raw.type === 'field_mcq') {
+      const right = texts[keys.indexOf(raw.correct)] ?? ''
+      const longestWrong = Math.max(...texts.filter((_, i) => keys[i] !== raw.correct).map((t) => t.length))
+      if (right.length > MAX_LENGTH_RATIO * longestWrong)
+        push(`correct option is over ${MAX_LENGTH_RATIO}x the longest distractor (${right.length} vs ${longestWrong} chars)`)
+    }
   }
 
   const prov = raw.provenance

@@ -33,6 +33,12 @@ describe('validateItem', () => {
     expect(errs.some((e) => e.problem.includes('exactly one option'))).toBe(true)
   })
 
+  it('rejects a field answer more than twice as long as every distractor', () => {
+    const long = { key: 'A' as const, text: 'Risk-based, scaling obligations with the level of risk' }
+    const errs = validateItem({ ...valid, options: [long, ...valid.options.slice(1)] })
+    expect(errs.some((e) => e.problem.includes('longest distractor'))).toBe(true)
+  })
+
   it('rejects duplicate option texts', () => {
     const errs = validateItem({
       ...valid,
@@ -74,5 +80,16 @@ describe('shipped seed bank', () => {
     expect(items.length).toBeGreaterThanOrEqual(20)
     for (const item of items) expect(validateItem(item)).toEqual([])
     expect(validateBank(items)).toEqual([])
+  })
+
+  // Issue #8: the right answer is the longest option in 127 of 217 field items (chance is 25%).
+  // Ratchet: new or edited items must not make the "pick the longest" cue stronger.
+  it('does not let the longest option win more often than today', () => {
+    const field = loadBank().filter((i) => i.type === 'field_mcq')
+    const longest = field.filter((i) => {
+      const len = (k: string) => i.options.find((o) => o.key === k)!.text.length
+      return i.options.every((o) => o.key === i.correct || len(i.correct) > o.text.length)
+    })
+    expect(longest.length / field.length).toBeLessThanOrEqual(0.59)
   })
 })

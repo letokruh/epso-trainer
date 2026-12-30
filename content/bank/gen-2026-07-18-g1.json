@@ -177,19 +177,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Paragraph 6 empowers the Commission to add or modify conditions where evidence shows an Annex III system poses no significant risk, whereas paragraph 7 obliges the Commission to delete conditions where evidence shows deletion is necessary to maintain the level of protection"
+          "text": "Paragraph 6 empowers the Commission to add or modify conditions where evidence shows Annex III systems pose no significant risk; paragraph 7 obliges it to delete conditions where needed to maintain the level of protection"
         },
         {
           "key": "B",
-          "text": "Paragraph 6 obliges deletion of conditions while paragraph 7 merely empowers the Commission to add new conditions"
+          "text": "Paragraph 6 obliges the Commission to delete conditions, while paragraph 7 merely empowers it to add new conditions where evidence shows no significant risk"
         },
         {
           "key": "C",
-          "text": "Both paragraphs empower the Commission only to add conditions, differing solely in the consultation procedure required"
+          "text": "Both paragraphs empower the Commission only to add conditions, differing solely in the consultation procedure required before the delegated act is adopted"
         },
         {
           "key": "D",
-          "text": "Paragraph 6 applies to Annex I products while paragraph 7 applies to Annex III use cases"
+          "text": "Paragraph 6 applies to Annex I products while paragraph 7 applies to Annex III use cases, so each covers a different set of systems"
         }
       ],
       "correct": "A",
@@ -303,19 +303,19 @@
       "options": [
         {
           "key": "A",
-          "text": "That outputs are marked in a machine-readable format and detectable as artificially generated or manipulated, with technical solutions that are effective, interoperable, robust and reliable as far as technically feasible"
+          "text": "That outputs are marked in a machine-readable format and detectable as artificially generated or manipulated, using effective, interoperable, robust and reliable solutions as far as technically feasible"
         },
         {
           "key": "B",
-          "text": "That outputs are accompanied by a signed statement from the deployer confirming human review took place"
+          "text": "That outputs are accompanied by a signed statement from the deployer confirming that a human reviewed the content before release"
         },
         {
           "key": "C",
-          "text": "That outputs are withheld from publication until the AI Office certifies the labelling method"
+          "text": "That outputs are withheld from publication until the AI Office certifies the labelling method the provider intends to use"
         },
         {
           "key": "D",
-          "text": "That outputs are encrypted so that only the deployer can verify their artificial origin"
+          "text": "That outputs are encrypted so that only the deployer can verify their artificial origin, with no detection by the public"
         }
       ],
       "correct": "A",
@@ -849,19 +849,19 @@
       "options": [
         {
           "key": "A",
-          "text": "The seriousness, probability and scale of the harm that would be caused if the system were not used, and the seriousness, probability and scale of the consequences of using it for the rights and freedoms of all persons concerned."
+          "text": "The seriousness, probability and scale of the harm if the system were not used, and of the consequences of its use for the rights and freedoms of all persons concerned."
         },
         {
           "key": "B",
-          "text": "Only the total number of individuals whose biometric data will be scanned during the deployment."
+          "text": "Only the total number of individuals whose biometric data will be scanned during the deployment, as a measure of its intrusiveness."
         },
         {
           "key": "C",
-          "text": "Only whether the train station is owned by a public authority or a private company."
+          "text": "Only whether the train station is owned by a public authority or a private company, since that decides who controls the premises."
         },
         {
           "key": "D",
-          "text": "Only whether the suspect has previously been convicted of a similar offence."
+          "text": "Only whether the suspect has previously been convicted of a similar offence, since that indicates the risk of reoffending."
         }
       ],
       "correct": "A",
@@ -2109,19 +2109,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Provide common rules for the implementation of those obligations by means of implementing acts, adopted in accordance with the examination procedure referred to in Article 98(2)"
+          "text": "Provide common rules for implementing those obligations by means of implementing acts, adopted under the examination procedure in Article 98(2)"
         },
         {
           "key": "B",
-          "text": "Suspend the obligations in Articles 53 and 55 until a code of practice is agreed"
+          "text": "Suspend the obligations in Articles 53 and 55 for general-purpose AI providers until a code of practice is agreed"
         },
         {
           "key": "C",
-          "text": "Delegate the drafting of binding implementing rules to the scientific panel"
+          "text": "Delegate the drafting of binding implementing rules to the scientific panel of independent experts"
         },
         {
           "key": "D",
-          "text": "Extend the codes-of-practice deadline indefinitely without taking any further action"
+          "text": "Extend the codes-of-practice deadline indefinitely without taking any further action on those obligations"
         }
       ],
       "correct": "A",
@@ -2739,19 +2739,19 @@
       "options": [
         {
           "key": "A",
-          "text": "The data subject has given explicit consent to the processing for one or more specified purposes, unless Union or Member State law bars removing the prohibition even by consent"
+          "text": "The data subject has given explicit consent for one or more specified purposes, unless Union or Member State law bars lifting the prohibition even by consent"
         },
         {
           "key": "B",
-          "text": "The data subject has given ordinary consent as described in Article 6(1)(a)"
+          "text": "The data subject has given ordinary consent as described in Article 6(1)(a), which then suffices for special categories too"
         },
         {
           "key": "C",
-          "text": "The processing is necessary for the performance of a contract with the data subject"
+          "text": "The processing is necessary for the performance of a contract with the data subject, such as a paid health-app subscription"
         },
         {
           "key": "D",
-          "text": "The data has been anonymised prior to model training"
+          "text": "The data has been anonymised prior to model training, so that patients can no longer be identified from it"
         }
       ],
       "correct": "A",
@@ -7930,7 +7930,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Stages of the machine-learning pipeline (from business/data understanding through deployment) cross-referenced with ENISA's standard horizontal threat-taxonomy categories (nefarious activity/abuse, eavesdropping, physical attack, etc.)"
+          "text": "Machine-learning pipeline stages (from business/data understanding through deployment) cross-referenced with ENISA's horizontal threat taxonomy (nefarious activity/abuse, eavesdropping, physical attack, etc.)"
         },
         {
           "key": "B",
@@ -7938,11 +7938,11 @@
         },
         {
           "key": "C",
-          "text": "The CIA triad (confidentiality, integrity, availability) applied as the sole organizing axis for every AI asset"
+          "text": "The CIA triad (confidentiality, integrity, availability) applied as the sole organizing axis for every AI asset across the lifecycle"
         },
         {
           "key": "D",
-          "text": "MITRE ATT&CK tactic categories adapted one-to-one from enterprise IT into ML pipelines"
+          "text": "MITRE ATT&CK tactic categories (reconnaissance, initial access, exfiltration, etc.) adapted one-to-one from enterprise IT into ML pipelines"
         }
       ],
       "correct": "A",
