@@ -82,7 +82,8 @@ describe('shipped seed bank', () => {
     expect(validateBank(items)).toEqual([])
   })
 
-  // Issue #8: the right answer is the longest option in 127 of 217 field items (chance is 25%).
+  // Issue #8: the right answer was the longest option in 127 of 217 field items (chance is 25%);
+  // after the content pass on the 41 unreviewed items over 1.5x, it is 86 of 217 (39.6%).
   // Ratchet: new or edited items must not make the "pick the longest" cue stronger.
   it('does not let the longest option win more often than today', () => {
     const field = loadBank().filter((i) => i.type === 'field_mcq')
@@ -90,6 +91,6 @@ describe('shipped seed bank', () => {
       const len = (k: string) => i.options.find((o) => o.key === k)!.text.length
       return i.options.every((o) => o.key === i.correct || len(i.correct) > o.text.length)
     })
-    expect(longest.length / field.length).toBeLessThanOrEqual(0.59)
+    expect(longest.length / field.length).toBeLessThanOrEqual(0.4)
   })
 })
