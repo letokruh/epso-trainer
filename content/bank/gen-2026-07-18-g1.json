@@ -219,15 +219,15 @@
       "options": [
         {
           "key": "A",
-          "text": "That the natural persons are informed they are interacting with an AI system, unless this is obvious to a reasonably well-informed, observant and circumspect person given the circumstances"
+          "text": "That they are told they are interacting with an AI system, unless this is obvious to a reasonably well-informed person"
         },
         {
           "key": "B",
-          "text": "That the natural persons give explicit consent before every interaction with the AI system"
+          "text": "That the natural persons give explicit, recorded consent before every interaction with the AI system begins"
         },
         {
           "key": "C",
-          "text": "That the AI system is registered in the EU database before it interacts with any natural person"
+          "text": "That the AI system is registered in the EU database and its registration number is shown to every person it interacts with"
         },
         {
           "key": "D",
@@ -303,7 +303,7 @@
       "options": [
         {
           "key": "A",
-          "text": "That outputs are marked in a machine-readable format and detectable as artificially generated or manipulated, using effective, interoperable, robust and reliable solutions as far as technically feasible"
+          "text": "That outputs are marked in a machine-readable format and detectable as artificially generated, as far as technically feasible"
         },
         {
           "key": "B",
@@ -345,19 +345,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Where the AI-generated content has undergone a process of human review or editorial control and a natural or legal person holds editorial responsibility for the publication"
+          "text": "Where it has undergone human review or editorial control and a natural or legal person holds editorial responsibility"
         },
         {
           "key": "B",
-          "text": "Where the text was generated using a general-purpose AI model rather than a narrow AI system"
+          "text": "Where the text was generated using a general-purpose AI model rather than a narrow AI system built for one task"
         },
         {
           "key": "C",
-          "text": "Where the deployer is a private individual rather than a media organisation"
+          "text": "Where the deployer is a private individual publishing on a personal account rather than a media organisation"
         },
         {
           "key": "D",
-          "text": "Where the text is published behind a paywall rather than freely accessible"
+          "text": "Where the text is published behind a paywall, so that it reaches only paying subscribers rather than the general public"
         }
       ],
       "correct": "A",
@@ -387,19 +387,19 @@
       "options": [
         {
           "key": "A",
-          "text": "The model is presumed to have high impact capabilities under Article 51(1)(a), triggering classification as a general-purpose AI model with systemic risk"
+          "text": "The model is presumed to have high impact capabilities and so to be a general-purpose AI model with systemic risk"
         },
         {
           "key": "B",
-          "text": "The model is automatically classified as a high-risk AI system under Article 6(2)"
+          "text": "The model is automatically classified as a high-risk AI system under Article 6(2) and must be listed in Annex III"
         },
         {
           "key": "C",
-          "text": "The model must undergo third-party conformity assessment before being placed on the market"
+          "text": "The model must undergo third-party conformity assessment by a notified body before being placed on the market"
         },
         {
           "key": "D",
-          "text": "The model is exempt from the transparency obligations in Article 50 because of its scale"
+          "text": "The model is exempt from the transparency obligations in Article 50 because its scale already triggers stricter rules"
         }
       ],
       "correct": "A",
@@ -429,11 +429,11 @@
       "options": [
         {
           "key": "A",
-          "text": "A decision taken ex officio or following a qualified alert from the scientific panel, having regard to the criteria set out in Annex XIII, where the model has capabilities or impact equivalent to those in point (a)"
+          "text": "A Commission decision, ex officio or after a qualified alert from the scientific panel, having regard to the Annex XIII criteria"
         },
         {
           "key": "B",
-          "text": "A binding recommendation from the European Artificial Intelligence Board that must precede any Commission decision"
+          "text": "A binding recommendation from the European Artificial Intelligence Board, adopted by a two-thirds majority, that must precede any Commission decision"
         },
         {
           "key": "C",
@@ -471,7 +471,7 @@
       "options": [
         {
           "key": "A",
-          "text": "To supplement benchmarks and indicators and reflect the state of the art, in light of evolving technological developments such as algorithmic improvements or increased hardware efficiency, when necessary"
+          "text": "To supplement benchmarks and indicators so the thresholds reflect the state of the art as algorithms and hardware efficiency improve"
         },
         {
           "key": "B",
@@ -479,11 +479,11 @@
         },
         {
           "key": "C",
-          "text": "To reduce the compute threshold annually by a fixed percentage regardless of technological change"
+          "text": "To reduce the compute threshold annually by a fixed percentage set in the Regulation, regardless of technological change"
         },
         {
           "key": "D",
-          "text": "To align the thresholds with the third-party conformity assessment requirements referred to in Article 6(1)"
+          "text": "To align the thresholds with the third-party conformity assessment requirements referred to in Article 6(1) for products under Annex I"
         }
       ],
       "correct": "A",
@@ -513,7 +513,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Yes, because the prohibition covers systems whose effect (not only their objective) materially distorts behaviour and causes or is reasonably likely to cause significant harm."
+          "text": "Yes, because it is the effect, not only the objective, of materially distorting behaviour and causing significant harm that counts."
         },
         {
           "key": "B",
@@ -521,11 +521,11 @@
         },
         {
           "key": "C",
-          "text": "No, because Article 5(1)(a) applies only to techniques exploiting a person's age, disability, or economic situation."
+          "text": "No, because Article 5(1)(a) applies only to techniques exploiting a person's age, disability, or specific social or economic situation."
         },
         {
           "key": "D",
-          "text": "No, because the technique must be shown to target one specifically named individual rather than a group of users."
+          "text": "No, because the technique must be shown to target one specifically named individual rather than a group of users of the app."
         }
       ],
       "correct": "A",
@@ -555,11 +555,11 @@
       "options": [
         {
           "key": "A",
-          "text": "Article 5(1)(b), prohibiting AI systems that exploit vulnerabilities due to age, disability, or a specific social or economic situation to materially distort behaviour causing significant harm."
+          "text": "Article 5(1)(b), prohibiting AI systems that exploit vulnerabilities due to age, disability or a specific social or economic situation."
         },
         {
           "key": "B",
-          "text": "Article 5(1)(a), prohibiting subliminal techniques beyond a person's consciousness that manipulate any person's decisions."
+          "text": "Article 5(1)(a), prohibiting subliminal techniques beyond a person's consciousness that manipulate any person's decisions to their detriment."
         },
         {
           "key": "C",
@@ -597,11 +597,11 @@
       "options": [
         {
           "key": "A",
-          "text": "The detrimental treatment occurs in a social context unrelated to the context in which the underlying data was originally generated or collected."
+          "text": "The detrimental treatment occurs in a social context unrelated to the one in which the data was originally collected."
         },
         {
           "key": "B",
-          "text": "The scoring system uses AI rather than a traditional statistical model to calculate the score."
+          "text": "The scoring system uses machine learning rather than a traditional statistical or rule-based model to calculate the score."
         },
         {
           "key": "C",
@@ -609,7 +609,7 @@
         },
         {
           "key": "D",
-          "text": "The scoring system is operated by a municipal authority rather than a private company."
+          "text": "The scoring system is operated by a municipal authority, and Article 5(1)(c) applies only to public authorities."
         }
       ],
       "correct": "A",
@@ -639,7 +639,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Yes, because it predicts the risk of a person committing a criminal offence based solely on profiling or personality-trait assessment, without supporting a human assessment grounded in objective, verifiable facts linked to criminal activity."
+          "text": "Yes: it predicts offending solely from profiling or personality traits, not in support of a human assessment based on objective, verifiable facts."
         },
         {
           "key": "B",
@@ -647,11 +647,11 @@
         },
         {
           "key": "C",
-          "text": "No, because risk-assessment tools of this kind are only prohibited when used by private companies, not by police forces."
+          "text": "No, because risk-assessment tools of this kind are only prohibited when used by private companies, not by police forces acting under national law."
         },
         {
           "key": "D",
-          "text": "Yes, but only because the tool processes social media data, which Article 5(1)(d) specifically prohibits AI systems from using."
+          "text": "Yes, but only because the tool processes social media data, which Article 5(1)(d) specifically prohibits police AI systems from using for any purpose."
         }
       ],
       "correct": "A",
@@ -1143,11 +1143,11 @@
       "options": [
         {
           "key": "A",
-          "text": "The Article 9 risk management aspects may be part of, or combined with, the risk management procedures already established under that other Union law"
+          "text": "The Article 9 aspects may be part of, or combined with, the risk management procedures under that other Union law"
         },
         {
           "key": "B",
-          "text": "The provider is fully exempted from Article 9 because equivalent Union law already applies"
+          "text": "The provider is fully exempted from Article 9 because equivalent risk management obligations already apply under Union law"
         },
         {
           "key": "C",
@@ -1185,11 +1185,11 @@
       "options": [
         {
           "key": "A",
-          "text": "Biases likely to affect the health and safety of persons, negatively impact fundamental rights, or lead to discrimination prohibited under Union law"
+          "text": "Biases likely to affect health and safety, harm fundamental rights or lead to discrimination prohibited by Union law"
         },
         {
           "key": "B",
-          "text": "Biases arising exclusively from the age of the data set since its last update"
+          "text": "Biases arising exclusively from the age of the data set since its last update or collection"
         },
         {
           "key": "C",
@@ -1197,7 +1197,7 @@
         },
         {
           "key": "D",
-          "text": "Biases identified only by third-party auditors after the system is placed on the market"
+          "text": "Biases identified only by third-party auditors after the system is placed on the market, under a post-market audit plan"
         }
       ],
       "correct": "A",
@@ -1479,7 +1479,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Feedback loops, where biased outputs influence inputs for future operations; these must be eliminated or reduced as far as possible and addressed with appropriate mitigation measures"
+          "text": "Feedback loops, where biased outputs feed future inputs; they must be eliminated or reduced as far as possible and mitigated"
         },
         {
           "key": "B",
@@ -1491,7 +1491,7 @@
         },
         {
           "key": "D",
-          "text": "Concept collapse, which must be addressed by reverting to the system's original training configuration"
+          "text": "Concept collapse, which must be addressed by reverting to the system's original training configuration and freezing further learning"
         }
       ],
       "correct": "A",
@@ -1731,19 +1731,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Put in place a policy to comply with Union copyright law, including identifying and complying with rights reservations expressed under Article 4(3) of Directive (EU) 2019/790"
+          "text": "Put in place a copyright policy that identifies and honours rights reservations under Article 4(3) of Directive (EU) 2019/790"
         },
         {
           "key": "B",
-          "text": "Obtain an individual licence from every rightsholder whose work appears in the training data"
+          "text": "Obtain an individual licence from every rightsholder whose work appears in the training data before training begins"
         },
         {
           "key": "C",
-          "text": "Publish the complete training dataset so that rightsholders can verify use of their works"
+          "text": "Publish the complete training dataset, listing the source of each work, so that rightsholders can verify any use of their works"
         },
         {
           "key": "D",
-          "text": "Pay a copyright compensation levy to the AI Office"
+          "text": "Pay a copyright compensation levy to the AI Office, calculated on the volume of protected works used in training"
         }
       ],
       "correct": "A",
@@ -2025,15 +2025,15 @@
       "options": [
         {
           "key": "A",
-          "text": "Perform model evaluation in accordance with standardised protocols and tools reflecting the state of the art, including conducting and documenting adversarial testing"
+          "text": "Evaluate the model using state-of-the-art standardised protocols and tools, including documented adversarial testing"
         },
         {
           "key": "B",
-          "text": "Submit the model's full source code to the AI Office for pre-market approval"
+          "text": "Submit the model's full source code and weights to the AI Office for pre-market approval before release"
         },
         {
           "key": "C",
-          "text": "Obtain third-party certification from a notified body before placing the model on the market"
+          "text": "Obtain third-party certification from a notified body, as for high-risk AI systems, before placing the model on the market"
         },
         {
           "key": "D",
@@ -2067,15 +2067,15 @@
       "options": [
         {
           "key": "A",
-          "text": "Keep track of, document, and report the incident without undue delay to the AI Office and, as appropriate, to national competent authorities"
+          "text": "Track, document and report it without undue delay to the AI Office and, where appropriate, national authorities"
         },
         {
           "key": "B",
-          "text": "Report the incident within 72 hours exclusively to the model's affected end users"
+          "text": "Report the incident within 72 hours exclusively to the model's affected end users, not to any public authority"
         },
         {
           "key": "C",
-          "text": "Recall the model from the Union market within 15 days of the incident"
+          "text": "Recall the model from the Union market within 15 days of the incident and suspend access for all downstream providers"
         },
         {
           "key": "D",
@@ -2277,11 +2277,11 @@
       "options": [
         {
           "key": "A",
-          "text": "As the administrative cooperation group (ADCO) for the AI Act within the meaning of Article 30 of Regulation (EU) 2019/1020"
+          "text": "As the administrative cooperation group (ADCO) for the AI Act under Article 30 of Regulation (EU) 2019/1020"
         },
         {
           "key": "B",
-          "text": "As the single point of contact designated under that Regulation"
+          "text": "As the single point of contact designated under that Regulation for cooperation with the Commission"
         },
         {
           "key": "C",
@@ -2289,7 +2289,7 @@
         },
         {
           "key": "D",
-          "text": "As the secretariat for the European Data Protection Board under that Regulation"
+          "text": "As the secretariat for the European Data Protection Board when it handles market surveillance matters under that Regulation"
         }
       ],
       "correct": "A",
@@ -2655,7 +2655,7 @@
       "options": [
         {
           "key": "A",
-          "text": "the company's interest in training the model is not overridden by the data subjects' interests or fundamental rights and freedoms, particularly where the data subject is a child"
+          "text": "the company's interest is not overridden by the data subjects' interests or fundamental rights, particularly where they are children"
         },
         {
           "key": "B",
@@ -2667,7 +2667,7 @@
         },
         {
           "key": "D",
-          "text": "the scraping activity was authorised by a Union legislative act specifically permitting AI training"
+          "text": "the scraping activity was authorised by a Union or Member State legislative act specifically permitting the use of data for AI training"
         }
       ],
       "correct": "A",
@@ -2781,19 +2781,19 @@
       "options": [
         {
           "key": "A",
-          "text": "produces legal effects or similarly significantly affects the data subject and is based solely on automated processing, including profiling"
+          "text": "is based solely on automated processing, including profiling, and has legal or similarly significant effects"
         },
         {
           "key": "B",
-          "text": "involves the processing of special categories of personal data under Article 9"
+          "text": "involves the processing of special categories of personal data under Article 9, such as data revealing ethnic origin"
         },
         {
           "key": "C",
-          "text": "was not preceded by a data protection impact assessment under Article 35"
+          "text": "was not preceded by a data protection impact assessment under Article 35, which this kind of credit scoring requires"
         },
         {
           "key": "D",
-          "text": "relies on a training dataset collected without the data subject's knowledge"
+          "text": "relies on a training dataset collected without the data subject's knowledge or the information required by Article 14"
         }
       ],
       "correct": "A",
@@ -2865,19 +2865,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Suitable measures including at least the right to obtain human intervention, to express a point of view, and to contest the decision"
+          "text": "Suitable measures, at least the rights to obtain human intervention, to express a point of view and to contest the decision"
         },
         {
           "key": "B",
-          "text": "A requirement that a human always makes the final decision instead of the algorithm"
+          "text": "A requirement that a human always makes the final decision instead of the algorithm, which may only advise"
         },
         {
           "key": "C",
-          "text": "Explicit consent from each applicant prior to any automated scoring"
+          "text": "Explicit consent from each applicant prior to any automated scoring, collected separately from the contract"
         },
         {
           "key": "D",
-          "text": "A public register listing every automated decision made about each applicant"
+          "text": "A public register listing every automated decision made about each applicant, open to inspection by the supervisory authority"
         }
       ],
       "correct": "A",
@@ -3159,15 +3159,15 @@
       "options": [
         {
           "key": "A",
-          "text": "Without undue delay, of the same quality as is available to the data holder, free of charge and in a machine-readable format, generally on the basis of a simple request through electronic means"
+          "text": "Without undue delay, free of charge, in a machine-readable format and of the same quality as available to the data holder"
         },
         {
           "key": "B",
-          "text": "Within 30 calendar days of the request, subject to a reasonable administrative fee to cover retrieval costs"
+          "text": "Within 30 calendar days of the request, subject to a reasonable administrative fee to cover retrieval and formatting costs"
         },
         {
           "key": "C",
-          "text": "Only after the user demonstrates a legitimate interest to the competent authority designated under Article 37"
+          "text": "Only after the user demonstrates a legitimate interest to the competent authority designated under Article 37 of the Data Act"
         },
         {
           "key": "D",
@@ -3201,15 +3201,15 @@
       "options": [
         {
           "key": "A",
-          "text": "Undermine security requirements of the connected product laid down by Union or national law, resulting in a serious adverse effect on the health, safety or security of natural persons"
+          "text": "Undermine product security requirements under Union or national law, seriously harming the health, safety or security of persons"
         },
         {
           "key": "B",
-          "text": "Reduce the manufacturer's competitive advantage in the market for related services"
+          "text": "Reduce the manufacturer's competitive advantage in the market for related services and aftermarket repairs"
         },
         {
           "key": "C",
-          "text": "Reveal information that the data holder considers a trade secret and wishes to keep confidential from all parties"
+          "text": "Reveal information that the data holder considers a trade secret and wishes to keep confidential from the user and all third parties"
         },
         {
           "key": "D",
@@ -3369,7 +3369,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Porting the customer's exportable data and digital assets to a different provider or to an on-premises ICT infrastructure, including after benefiting from a free-tier offering"
+          "text": "Porting its exportable data and digital assets to another provider or on-premises ICT infrastructure, including after a free tier"
         },
         {
           "key": "B",
@@ -3377,7 +3377,7 @@
         },
         {
           "key": "C",
-          "text": "Retaining exclusive rights to analytics the source provider generated using its own proprietary algorithms"
+          "text": "Retaining exclusive rights to analytics the source provider generated using its own proprietary algorithms and models after switching"
         },
         {
           "key": "D",
@@ -3453,7 +3453,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Notify the customer within 14 working days of the switching request, duly justify the technical unfeasibility, and indicate an alternative transitional period not exceeding seven months"
+          "text": "Notify the customer within 14 working days, justify the unfeasibility and indicate an alternative period of at most seven months"
         },
         {
           "key": "B",
@@ -3465,7 +3465,7 @@
         },
         {
           "key": "D",
-          "text": "Refer the matter to the competent authority designated under Article 37 for a binding ruling on technical feasibility"
+          "text": "Refer the matter to the competent authority designated under Article 37 for a binding ruling on technical feasibility within 30 days"
         }
       ],
       "correct": "A",
@@ -3621,11 +3621,11 @@
       "options": [
         {
           "key": "A",
-          "text": "Make the conditions for allowing re-use, and the procedure for requesting re-use, publicly available via the single information point referred to in Article 8."
+          "text": "Make the re-use conditions and request procedure publicly available through the single information point in Article 8."
         },
         {
           "key": "B",
-          "text": "Negotiate and agree the conditions individually and confidentially with each prospective re-user."
+          "text": "Negotiate and agree the conditions individually and confidentially with each prospective re-user before granting access."
         },
         {
           "key": "C",
@@ -3705,7 +3705,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Where remote access cannot be allowed without jeopardising the rights and interests of third parties, and access is provided in accordance with high security standards."
+          "text": "Where remote access would jeopardise third parties' rights and interests, and access meets high security standards."
         },
         {
           "key": "B",
@@ -3713,11 +3713,11 @@
         },
         {
           "key": "C",
-          "text": "Only where the data is protected exclusively on grounds of statistical confidentiality."
+          "text": "Only where the data is protected exclusively on grounds of statistical confidentiality rather than commercial confidentiality."
         },
         {
           "key": "D",
-          "text": "Whenever the volume of data requested exceeds a threshold set by the public sector body."
+          "text": "Whenever the volume of data requested exceeds a threshold that the public sector body has set and published in advance."
         }
       ],
       "correct": "A",
@@ -3747,7 +3747,7 @@
       "options": [
         {
           "key": "A",
-          "text": "The re-user is prohibited from re-identifying any data subject, must take technical and operational measures to prevent re-identification, and must notify the public sector body of any data breach resulting in re-identification."
+          "text": "It must not re-identify any data subject, must take measures to prevent it, and must report any such breach to the public sector body."
         },
         {
           "key": "B",
@@ -3789,7 +3789,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Intermediation services between data subjects seeking to make personal data available and potential data users, in particular enabling the exercise of data subjects' rights under Regulation (EU) 2016/679."
+          "text": "Services between data subjects making personal data available and potential data users, helping them exercise GDPR rights."
         },
         {
           "key": "B",
@@ -3797,7 +3797,7 @@
         },
         {
           "key": "C",
-          "text": "Services of data cooperatives."
+          "text": "Services of data cooperatives that assist members in negotiating the terms and conditions for data processing."
         },
         {
           "key": "D",
@@ -3999,7 +3999,7 @@
       "options": [
         {
           "key": "A",
-          "text": "No, Article 5 does not oblige public sector bodies to create or adapt documents, or provide extracts, where this would involve disproportionate effort beyond a simple operation"
+          "text": "No, there is no duty to create or adapt documents where that involves disproportionate effort going beyond a simple operation"
         },
         {
           "key": "B",
@@ -4007,7 +4007,7 @@
         },
         {
           "key": "C",
-          "text": "Yes, but only where the requested information belongs to a dataset listed as high-value under Article 14"
+          "text": "Yes, but only where the requested information belongs to a dataset listed as high-value under Article 14 and its implementing acts"
         },
         {
           "key": "D",
@@ -4041,7 +4041,7 @@
       "options": [
         {
           "key": "A",
-          "text": "The data may instead be made available within a time frame, or subject to temporary technical restrictions, that do not unduly impair exploitation of its economic and social potential"
+          "text": "Within a time frame or with temporary technical restrictions not unduly impairing its economic and social potential"
         },
         {
           "key": "B",
@@ -4049,11 +4049,11 @@
         },
         {
           "key": "C",
-          "text": "The body may make the data available only once the requester covers the full cost of building the API"
+          "text": "The body may make the data available only once the requester covers the full cost of building and running the API"
         },
         {
           "key": "D",
-          "text": "The dataset must automatically be added to the list of high-value datasets to qualify for the delay"
+          "text": "The dataset must automatically be added to the list of high-value datasets in order to qualify for the delayed release"
         }
       ],
       "correct": "A",
@@ -4083,7 +4083,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Re-use is free of charge, but recovery of the marginal costs of reproduction, provision and dissemination, plus costs of anonymising personal data and protecting commercially confidential information, may be allowed"
+          "text": "Free by default; marginal costs of reproduction, provision and dissemination, plus anonymisation and confidentiality protection, may be recovered"
         },
         {
           "key": "B",
@@ -4095,7 +4095,7 @@
         },
         {
           "key": "D",
-          "text": "Re-use is free of charge, and only reproduction costs may be recovered, excluding provision, dissemination or anonymisation costs"
+          "text": "Re-use is free of charge, and only reproduction costs may be recovered; provision, dissemination and anonymisation costs must be borne by the body"
         }
       ],
       "correct": "A",
@@ -4503,7 +4503,7 @@
       "options": [
         {
           "key": "A",
-          "text": "In a secure non-public section, containing only the specified information items and accessible solely to the Commission and the national authorities referred to in Article 74(8)."
+          "text": "In a secure non-public section, with only the listed information, open solely to the Commission and the Article 74(8) authorities."
         },
         {
           "key": "B",
@@ -4515,7 +4515,7 @@
         },
         {
           "key": "D",
-          "text": "In a section accessible to any market surveillance authority in any Member State without restriction."
+          "text": "In a section accessible to any market surveillance authority in any Member State, without restriction on the information it may consult."
         }
       ],
       "correct": "A",
@@ -5175,7 +5175,7 @@
       "options": [
         {
           "key": "A",
-          "text": "The EU legislature enjoys discretion, subject to judicial review for manifest error, to choose between a delegated and an implementing act based on the nature and content of the empowerment conferred, not merely on whether the measure involves some element of assessment"
+          "text": "The legislature has discretion, reviewable for manifest error, to choose between delegated and implementing acts by the nature and content of the power conferred"
         },
         {
           "key": "B",
@@ -5511,11 +5511,11 @@
       "options": [
         {
           "key": "A",
-          "text": "Data leakage: test-set information was used to compute the scaling statistics before the split"
+          "text": "Data leakage: test data was used to compute the scaling statistics"
         },
         {
           "key": "B",
-          "text": "The model is underfitting due to feature standardization"
+          "text": "The model is underfitting as a side effect of feature standardization"
         },
         {
           "key": "C",
@@ -5637,7 +5637,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Repeated multiplication of small sigmoid derivatives during backpropagation shrinks gradients exponentially with depth"
+          "text": "Vanishing gradients: small sigmoid derivatives multiply across layers in backpropagation"
         },
         {
           "key": "B",
@@ -5645,7 +5645,7 @@
         },
         {
           "key": "C",
-          "text": "The loss function is not differentiable at the sigmoid's saturation points"
+          "text": "The loss function is not differentiable at the sigmoid's saturation points, so updates stall"
         },
         {
           "key": "D",
@@ -5804,19 +5804,19 @@
       "options": [
         {
           "key": "A",
-          "text": "To prevent the dot products from growing large in magnitude and pushing the softmax into regions with extremely small gradients"
+          "text": "To stop large dot products from pushing the softmax into regions with tiny gradients"
         },
         {
           "key": "B",
-          "text": "To normalize the attention weights so they sum exactly to one across all heads"
+          "text": "To normalize the attention weights so they sum exactly to one across all attention heads"
         },
         {
           "key": "C",
-          "text": "To reduce the number of parameters needed in the query and key projection matrices"
+          "text": "To reduce the number of parameters needed in the query and key projection matrices of each head"
         },
         {
           "key": "D",
-          "text": "To ensure positional encodings remain orthogonal across different sequence positions"
+          "text": "To ensure positional encodings remain orthogonal across different sequence positions and layers"
         }
       ],
       "correct": "A",
@@ -6009,19 +6009,19 @@
       "options": [
         {
           "key": "A",
-          "text": "It allows the model's knowledge to be updated or expanded by revising the retrieval index, without retraining the generator's parameters"
+          "text": "Its knowledge can be updated by revising the retrieval index, without retraining the generator"
         },
         {
           "key": "B",
-          "text": "It permanently eliminates hallucination, since all outputs are grounded in retrieved text"
+          "text": "It permanently eliminates hallucination, since every output is copied from or grounded in retrieved text"
         },
         {
           "key": "C",
-          "text": "It removes the need for the generator component to be pretrained on any text corpus"
+          "text": "It removes the need for the generator component to be pretrained on any text corpus before fine-tuning"
         },
         {
           "key": "D",
-          "text": "It guarantees lower inference latency than a purely parametric model of equivalent size"
+          "text": "It guarantees lower inference latency than a purely parametric model of equivalent parameter count"
         }
       ],
       "correct": "A",
@@ -6091,15 +6091,15 @@
       "options": [
         {
           "key": "A",
-          "text": "generated content that is fluent and plausible-sounding but factually incorrect or unsupported by the input or world knowledge"
+          "text": "fluent, plausible content that is false or unsupported by the input or by world knowledge"
         },
         {
           "key": "B",
-          "text": "any output that a user subjectively finds unhelpful or poorly phrased"
+          "text": "any output that a user subjectively finds unhelpful, off-topic or poorly phrased"
         },
         {
           "key": "C",
-          "text": "a training failure in which the loss diverges during pretraining"
+          "text": "a training failure in which the loss diverges and the model's outputs become random during pretraining"
         },
         {
           "key": "D",
@@ -6132,7 +6132,7 @@
       "options": [
         {
           "key": "A",
-          "text": "BERT uses bidirectional self-attention over the full input via a masked-language-modeling objective, while GPT uses causal self-attention that masks future tokens"
+          "text": "BERT uses bidirectional self-attention via masked language modelling; GPT uses causal attention that hides future tokens"
         },
         {
           "key": "B",
@@ -6140,11 +6140,11 @@
         },
         {
           "key": "C",
-          "text": "BERT and GPT both use identical bidirectional attention, differing only in the number of layers"
+          "text": "BERT and GPT both use identical bidirectional attention over the full input, differing only in the number of layers"
         },
         {
           "key": "D",
-          "text": "GPT uses an encoder-decoder architecture with cross-attention, while BERT uses decoder-only attention"
+          "text": "GPT uses an encoder-decoder architecture with cross-attention between the two stacks, while BERT uses decoder-only attention"
         }
       ],
       "correct": "A",
@@ -6255,19 +6255,19 @@
       "options": [
         {
           "key": "A",
-          "text": "CACE (Changing Anything Changes Everything): tight entanglement among features and model components means altering one input can shift the behavior of the whole system"
+          "text": "CACE (Changing Anything Changes Everything): entangled inputs mean one change shifts the whole system's behaviour"
         },
         {
           "key": "B",
-          "text": "Concept drift: the statistical relationship between inputs and the target has changed over time"
+          "text": "Concept drift: the statistical relationship between inputs and the target has changed over time in production"
         },
         {
           "key": "C",
-          "text": "Data cascades: an undetected upstream data-quality defect is propagating silently through the pipeline"
+          "text": "Data cascades: an undetected upstream data-quality defect is propagating silently through every stage of the pipeline"
         },
         {
           "key": "D",
-          "text": "Feedback loops: the model's own past predictions are altering the distribution of future training data"
+          "text": "Feedback loops: the model's own past predictions are altering the distribution of the data it is later retrained on"
         }
       ],
       "correct": "A",
@@ -6507,7 +6507,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Violation of SUTVA (stable unit treatment value assumption) via interference between the treatment and control experiences within the same user's session"
+          "text": "SUTVA violation: control and treatment experiences in one user's session interfere with each other"
         },
         {
           "key": "B",
@@ -6515,11 +6515,11 @@
         },
         {
           "key": "C",
-          "text": "Confounding introduced by an unmeasured pre-treatment variable correlated with assignment"
+          "text": "Confounding introduced by an unmeasured pre-treatment variable correlated with treatment assignment"
         },
         {
           "key": "D",
-          "text": "Regression to the mean in the measured conversion metric across test periods"
+          "text": "Regression to the mean in the measured conversion metric between the pre-test and test periods"
         }
       ],
       "correct": "A",
